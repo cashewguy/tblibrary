@@ -3,13 +3,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://tblibrary.com/tags/bookreview/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://tblibrary.com/tags/favorites/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://tblibrary.com/tags/small-press-club/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://tblibrary.com/tags/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://tblibrary.com/fun/fun-reviews/</loc>
     <lastmod>2026-11-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/tags/gamereview/</loc>
-    <lastmod>2026-11-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://tblibrary.com/tags/</loc>
     <lastmod>2026-11-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/books/ocarina-of-time---nintendo/</loc>
@@ -18,9 +30,6 @@
     <loc>https://tblibrary.com/tags/videogame/</loc>
     <lastmod>2026-11-07T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://tblibrary.com/tags/bookreview/</loc>
-    <lastmod>2026-10-29T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://tblibrary.com/tags/cormacmccarthy/</loc>
     <lastmod>2026-10-29T00:00:00+00:00</lastmod>
   </url><url>
@@ -28,9 +37,6 @@
     <lastmod>2026-10-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/tags/annieernaux/</loc>
-    <lastmod>2026-10-22T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://tblibrary.com/tags/favorites/</loc>
     <lastmod>2026-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/books/getting-lost---annie-ernaux/</loc>
@@ -55,9 +61,6 @@
     <lastmod>2026-09-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/tags/ripreads/</loc>
-    <lastmod>2026-09-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://tblibrary.com/tags/small-press-club/</loc>
     <lastmod>2026-09-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://tblibrary.com/books/the-valley-of-vengeful-ghosts---kim-fu/</loc>

@@ -6,8 +6,17 @@
     <description>Recent content in Now on TB Library</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tblibrary.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cathedrals</title>
+      <link>https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/</guid>
+      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
+&lt;p&gt;The November/December pick for my Small Press Book Club. Our group read &lt;em&gt;&lt;a href=&#34;https://charcopress.com/products/elena-knows&#34;&gt;Elena Knows&lt;/a&gt;&lt;/em&gt; sometime in 2024, though I missed that book. I remember the response being very positive, so I chose &lt;em&gt;Cathedrals&lt;/em&gt; to follow the author and press (Charco Press). Piñeiro is becoming a favorite for the group, and I suspect we will cover any translation that Charco puts out of her work.&lt;/p&gt;
+&lt;p&gt;As with &lt;em&gt;Elena Knows,&lt;/em&gt; the group enjoyed &lt;em&gt;Cathedrals.&lt;/em&gt; As for myself, it is probably the best book the club read in 2026 as a straight fiction (&lt;em&gt;&lt;a href=&#34;https://tblibrary.com/books/getting-lost---annie-ernaux/&#34;&gt;Getting Lost&lt;/a&gt;&lt;/em&gt; being nonfiction), rivaled only by our January pick, &lt;em&gt;&lt;a href=&#34;https://tblibrary.com/books/stoner---john-williams/&#34;&gt;Stoner&lt;/a&gt;&lt;/em&gt;. Piñeiro sets up a progression of narrators, each looking back 30 years on the mysterious and gruesome death of Ana Sardá. Shortly after dying in a neighborhood cathedral, her body is found dismembered and burned in a nearby vacant lot. We begin with her older sister, middle-child Lía, who quits Argentina after the funeral and lives her life at the end of the Camino de Santiago in Galicia, Spain. The inciting event of the book is the disappearance of her nephew, Matteo, son of sister Carmen and her husband Julián. Along the way we hear more from Marcela, Ana’s childhood friend, Matteo’s parents, and the Sardá father, Alfredo.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fun? In Book Reviews</title>
       <link>https://tblibrary.com/fun/fun-reviews/</link>
@@ -18,6 +27,11 @@
 &lt;br /&gt;
 &lt;script&gt;
 const funrev_points = [
+    {
+      title: &#34;\&#34;Cathedrals\&#34;&#34;,
+      rating:  5 ,
+      fun:  2 ,
+    },
     {
       title: &#34;\&#34;The Road\&#34;&#34;,
       rating:  5 ,
@@ -2211,7 +2225,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Fiction&#34;,&#34;Nonfiction&#34;,&#34;Memoir&#34;,&#34;Theory&#34;,&#34;Reference&#34;,&#34;Poetry&#34;,&#34;Drama&#34;,&#34;Essays&#34;,&#34;Audiobook&#34;,];
 
-  const dataValues = [ 173 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
+  const dataValues = [ 174 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
 
   new Chart(ctx, {
     type: &#39;pie&#39;,
@@ -2243,7 +2257,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Literary Fiction&#34;,&#34;Science Fiction&#34;,&#34;Other&#34;,&#34;Memoir&#34;,&#34;Fantasy&#34;,&#34;Social Science \/ Policy&#34;,&#34;History&#34;,&#34;Horror&#34;,&#34;Science&#34;,&#34;Suspense \/ Thriller \/ Mystery&#34;,&#34;Essay \/ Criticism&#34;,&#34;Comic Book&#34;,&#34;Arts \/ Photography&#34;,&#34;History \/ Biography&#34;,&#34;Short Stories&#34;,&#34;Poetry&#34;,&#34;Pop Self-Help&#34;,&#34;Satire&#34;,&#34;Screenplay&#34;,&#34;TV \u0026 Film&#34;,&#34;Technology&#34;,];
 
-  const dataValues = [ 81 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 7 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
+  const dataValues = [ 82 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 7 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
 
   const backgroundColors = labels.map(() =&gt;
     `hsla(${Math.floor(Math.random()*360)}, 65%, 60%, 0.65)`
@@ -2466,7 +2480,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
-        data-tags=&#34;bookreview,AnnieErnaux&#34;
+        data-tags=&#34;bookreview,AnnieErnaux,small-press-club&#34;
       &gt;
         &lt;td&gt;Annie Ernaux&lt;/td&gt;
         &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/getting-lost---annie-ernaux/&#34;&gt;Getting Lost&lt;/a&gt;&lt;/td&gt;
@@ -2955,6 +2969,18 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
         &lt;td&gt;2024-11-19&lt;/td&gt;
         &lt;td&gt;0&lt;/td&gt;
         &lt;td&gt;0.00&lt;/td&gt;
+      &lt;/tr&gt;&lt;tr
+        data-owned=&#34;true&#34;
+        data-read=&#34;true&#34;
+        data-tags=&#34;bookreview,small-press-club,favorites&#34;
+      &gt;
+        &lt;td&gt;Claudia Piñeiro&lt;/td&gt;
+        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/&#34;&gt;Cathedrals&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Fiction&lt;/td&gt;
+        &lt;td&gt;Literary Fiction&lt;/td&gt;
+        &lt;td&gt;2026-12-02&lt;/td&gt;
+        &lt;td&gt;5&lt;/td&gt;
+        &lt;td&gt;2&lt;/td&gt;
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
@@ -38959,7 +38985,7 @@ I&#39;d hoped that 2025 would be the year I broke 100, but it was not to be. Tha
       <guid>https://tblibrary.com/2026/</guid>
       <description>&lt;center&gt;
 &lt;div class=&#34;giant-text&#34;&gt;
-  47
+  48
 Books	in 2026
 &lt;/div&gt;
 &lt;/center&gt;
@@ -39221,8 +39247,18 @@ Books	in 2026
   
 
   
+
+  
+  
+
+  
+    
     
+  
+
+  
     
+    
   
 
   
@@ -39597,6 +39633,8 @@ Books	in 2026
 
 
 
+
+  
 
   
 
@@ -39737,6 +39775,20 @@ Books	in 2026
   
 
 
+
+  
+  
+
+  
+    
+    
+
+    
+    
+  
+
+  
+  
 
   
   
@@ -40482,7 +40534,7 @@ Books	in 2026
       }
 
       const rawLabels = &#34;[\&#34;0.0\&#34;,\&#34;2.0\&#34;,\&#34;2.5\&#34;,\&#34;3.0\&#34;,\&#34;3.5\&#34;,\&#34;4.0\&#34;,\&#34;4.5\&#34;,\&#34;5.0\&#34;]&#34;;
-      const rawData   = &#34;[4,4,2,6,4,14,3,10]&#34;;
+      const rawData   = &#34;[4,4,2,6,4,14,3,11]&#34;;
 
       const labels = normalizeToArray(rawLabels).map(v =&gt; String(v));
       const data   = normalizeToArray(rawData).map(v =&gt; Number(v));
@@ -40546,6 +40598,12 @@ Books	in 2026
 
 
 
+
+  
+  
+    
+    
+  
 
   
   
