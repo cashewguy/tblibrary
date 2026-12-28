@@ -6,8 +6,25 @@
     <description>Recent content in Now on TB Library</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tblibrary.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Northranger</title>
+      <link>https://tblibrary.com/books/northranger---rey-terciero/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tblibrary.com/books/northranger---rey-terciero/</guid>
+      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
+&lt;p&gt;Inspired by &lt;em&gt;Northranger Abbey&lt;/em&gt; by Jane Austen, this graphic novel follows a teen, Cade, from Abilene, TX, as he’s sent with his step-father out to the countryside to work on a farm over the summer. There, he meets and falls for the ranch owner’s handsome cowboy son. All is not well at the ranch, however, and Cade becomes increasingly anxious and concerned as the story goes on…&lt;/p&gt;
+&lt;p&gt;I bought this after seeing a panel of it somewhere, maybe on reddit or something. I loved the art style and upon reading the description, put an order in. As a queer person that grew up in a rural area, there is a lot here that spoke to me. For one, there is a canon event where Henry, who Cade has fallen for, uses the bottom of his shirt to wipe away sweat from his brow. Surely, all rural gay teens have seen this and swooned. It’s a mostly sweet story, though, following 17-year-old Cade and 18-year-old Henry on this farm. Cade is closeted, as is Henry, and there are a lot of external negative forces at play. Real and perceived homophobia, physical and emotional violence.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Beauty of Men</title>
+      <link>https://tblibrary.com/books/the-beauty-of-men---andrew-holleran/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tblibrary.com/books/the-beauty-of-men---andrew-holleran/</guid>
+      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
+&lt;p&gt;Holleran’s &lt;em&gt;Beauty of Men&lt;/em&gt; comes to my bookshelf from nowhere. I can’t recall what I was reading that made me order it. Probably some article from Garth Greenwell or some reference in a different book. I’m always seeing books referenced in whatever I’m currently reading and ordering them (that is now Joe Ratzinger AKA a former Pope’s book &lt;em&gt;Introduction to Christianity&lt;/em&gt; arrived on my shelf). What did I hope to find in these pages, covered by a Romanesque statue of a man’s lovely pectorals? I hoped for some descriptions of lust and love. A little bit of trashy sex, not sparing the semen. Emotion. The kind of love that—in 1997 when the book released—is engorged by secrecy or risk.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cathedrals</title>
       <link>https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/</link>
@@ -27,6 +44,16 @@
 &lt;br /&gt;
 &lt;script&gt;
 const funrev_points = [
+    {
+      title: &#34;\&#34;Northranger\&#34;&#34;,
+      rating:  4.5 ,
+      fun: &#34;3.67&#34;,
+    },
+    {
+      title: &#34;\&#34;The Beauty of Men\&#34;&#34;,
+      rating:  3 ,
+      fun:  1 ,
+    },
     {
       title: &#34;\&#34;Cathedrals\&#34;&#34;,
       rating:  5 ,
@@ -681,11 +708,6 @@ const funrev_points = [
       title: &#34;\&#34;South and West\&#34;&#34;,
       rating: &#34;4&#34;,
       fun: &#34;2.33&#34;,
-    },
-    {
-      title: &#34;\&#34;Rejection\&#34;&#34;,
-      rating: &#34;4&#34;,
-      fun: &#34;3.33&#34;,
     },
     {
       title: &#34;\&#34;The Old Man \u0026 The Sea\&#34;&#34;,
@@ -2225,7 +2247,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Fiction&#34;,&#34;Nonfiction&#34;,&#34;Memoir&#34;,&#34;Theory&#34;,&#34;Reference&#34;,&#34;Poetry&#34;,&#34;Drama&#34;,&#34;Essays&#34;,&#34;Audiobook&#34;,];
 
-  const dataValues = [ 174 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
+  const dataValues = [ 175 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
 
   new Chart(ctx, {
     type: &#39;pie&#39;,
@@ -2255,9 +2277,9 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
   const ctx = document.getElementById(&#39;reviewGenreChart&#39;).getContext(&#39;2d&#39;);
 
-  const labels = [&#34;Literary Fiction&#34;,&#34;Science Fiction&#34;,&#34;Other&#34;,&#34;Memoir&#34;,&#34;Fantasy&#34;,&#34;Social Science \/ Policy&#34;,&#34;History&#34;,&#34;Horror&#34;,&#34;Science&#34;,&#34;Suspense \/ Thriller \/ Mystery&#34;,&#34;Essay \/ Criticism&#34;,&#34;Comic Book&#34;,&#34;Arts \/ Photography&#34;,&#34;History \/ Biography&#34;,&#34;Short Stories&#34;,&#34;Poetry&#34;,&#34;Pop Self-Help&#34;,&#34;Satire&#34;,&#34;Screenplay&#34;,&#34;TV \u0026 Film&#34;,&#34;Technology&#34;,];
+  const labels = [&#34;Literary Fiction&#34;,&#34;Science Fiction&#34;,&#34;Other&#34;,&#34;Memoir&#34;,&#34;Fantasy&#34;,&#34;Social Science \/ Policy&#34;,&#34;History&#34;,&#34;Horror&#34;,&#34;Science&#34;,&#34;Suspense \/ Thriller \/ Mystery&#34;,&#34;Comic Book&#34;,&#34;Essay \/ Criticism&#34;,&#34;Arts \/ Photography&#34;,&#34;History \/ Biography&#34;,&#34;Short Stories&#34;,&#34;Poetry&#34;,&#34;Pop Self-Help&#34;,&#34;Satire&#34;,&#34;Screenplay&#34;,&#34;TV \u0026 Film&#34;,&#34;Technology&#34;,];
 
-  const dataValues = [ 82 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 7 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
+  const dataValues = [ 82 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 8 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
 
   const backgroundColors = labels.map(() =&gt;
     `hsla(${Math.floor(Math.random()*360)}, 65%, 60%, 0.65)`
@@ -2441,6 +2463,18 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
         &lt;td&gt;2025-06-09&lt;/td&gt;
         &lt;td&gt;4.5&lt;/td&gt;
         &lt;td&gt;3.67&lt;/td&gt;
+      &lt;/tr&gt;&lt;tr
+        data-owned=&#34;true&#34;
+        data-read=&#34;true&#34;
+        data-tags=&#34;bookreview,queer,autographed&#34;
+      &gt;
+        &lt;td&gt;Andrew Holleran&lt;/td&gt;
+        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/the-beauty-of-men---andrew-holleran/&#34;&gt;The Beauty of Men&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Fiction&lt;/td&gt;
+        &lt;td&gt;Literary Fiction&lt;/td&gt;
+        &lt;td&gt;2026-12-27&lt;/td&gt;
+        &lt;td&gt;3&lt;/td&gt;
+        &lt;td&gt;1&lt;/td&gt;
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
@@ -5072,6 +5106,18 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
+        data-tags=&#34;bookreview,queer,graphicnovel&#34;
+      &gt;
+        &lt;td&gt;Rey Terciero&lt;/td&gt;
+        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/northranger---rey-terciero/&#34;&gt;Northranger&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Fiction&lt;/td&gt;
+        &lt;td&gt;Comic Book&lt;/td&gt;
+        &lt;td&gt;2026-12-27&lt;/td&gt;
+        &lt;td&gt;4.5&lt;/td&gt;
+        &lt;td&gt;3.67&lt;/td&gt;
+      &lt;/tr&gt;&lt;tr
+        data-owned=&#34;true&#34;
+        data-read=&#34;true&#34;
         data-tags=&#34;bookreview,favorites,nuclear,foliosociety&#34;
       &gt;
         &lt;td&gt;Richard Rhodes&lt;/td&gt;
@@ -5633,18 +5679,6 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
         &lt;td&gt;2024-05-19&lt;/td&gt;
         &lt;td&gt;5&lt;/td&gt;
         &lt;td&gt;2.33&lt;/td&gt;
-      &lt;/tr&gt;&lt;tr
-        data-owned=&#34;true&#34;
-        data-read=&#34;true&#34;
-        data-tags=&#34;bookreview,TonyTulathimutte&#34;
-      &gt;
-        &lt;td&gt;Tony Tulathimutte&lt;/td&gt;
-        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/rejection/&#34;&gt;Rejection&lt;/a&gt;&lt;/td&gt;
-        &lt;td&gt;Fiction&lt;/td&gt;
-        &lt;td&gt;Literary Fiction&lt;/td&gt;
-        &lt;td&gt;2025-01-09&lt;/td&gt;
-        &lt;td&gt;4&lt;/td&gt;
-        &lt;td&gt;3.33&lt;/td&gt;
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
@@ -37176,72 +37210,6 @@ God help me, I carried out their instructions anyway.&amp;rdquo;&lt;/li&gt;
 &lt;p&gt;I liked it! Reading about the South is always a little fascinating. The regionality of this country is at times hard to reconcile, especially today with this vague monoculture and supposed shrunken world. I did not grow up in The South, but I grew up in a place that was quite insistent it was &lt;i&gt;Southern&lt;/i&gt;, and would you please remember that, everything in their character insisted.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Rejection</title>
-      <link>https://tblibrary.com/books/rejection/</link>
-      <pubDate>Thu, 09 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://tblibrary.com/books/rejection/</guid>
-      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
-&lt;h1 id=&#34;notes&#34;&gt;Notes&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;The Feminist (p1)
-&lt;ul&gt;
-&lt;li&gt;p11 - But if agonizing about being a creep is what proves he&amp;rsquo;s not a creep, and he stops worrying about being a creep, wouldn&amp;rsquo;t &lt;em&gt;that&lt;/em&gt; make him a creep?&lt;/li&gt;
-&lt;li&gt;p13 - Taking trips and seeing movies and attending events all seem pointless without anyone to experience them with, so it feels like his life cannot progress or even truly begin until he has found someone who will return his love.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Pics (p31)
-&lt;ul&gt;
-&lt;li&gt;Interesting portrayal of texting. No bother about picking up a phone really, just hard cuts to different type and formatting. Some discussion of scrolling through&amp;hellip;&lt;/li&gt;
-&lt;li&gt;p46 - The friendship, it seems, has been quietly ruined by its reckless redistricting. &amp;hellip; thinking about how his rejecting her to preserve their friendship is exactly what ended it, how it used to be a happy voluntary arrangement, and has now become something she is forced to settle for.&lt;/li&gt;
-&lt;li&gt;p47 - Alison realizes she has nothing new to report about her life that doesn&amp;rsquo;t in some way involve trying to get over him.&lt;/li&gt;
-&lt;li&gt;p63 - She knows casual sex isn&amp;rsquo;t inherently degrading, and any stigma around it is backward and boring, so it&amp;rsquo;s extra annoying that her own experiences are failing to affirm her, convincing her that she must be doing things wrong and is somehow different, otherwise she would not be finding herself reigniting the slut-shame she thought she&amp;rsquo;d intellectually smothered in college.&lt;/li&gt;
-&lt;li&gt;p65 - No surprise, then, that she finds solace in the simplicity of hate&amp;mdash;how comforting it feels to hate Neil, how succulent the fantasy that the world&amp;rsquo;s full complement of injustice could be concentrated in one stupid guy, and that to hate him silently, invent ways to undermine him, conscript others into this project, was to increase the world&amp;rsquo;s fairness.&lt;/li&gt;
-&lt;li&gt;p71 - What hurts the most is knowing that his rejection of her was fair.&lt;/li&gt;
-&lt;li&gt;p91 - And she will feel the same, nothing, and think, maybe I &lt;em&gt;am&lt;/em&gt; nothing, and this is the best I can offer to others, my absence in their lives, though they will never notice it or thank me. Still, their lives will be better for it.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Agegao, or, The Ballad of Sexual Repression (p92)
-&lt;ul&gt;
-&lt;li&gt;p95 - After a year goes by with his sexuality still theoretical, Kant suspects he must build his resume. The apps, everyone says, the apps! But when he tries one it feels like a minuscule butcher shop, an infinite display case of rumps, loins, and wursts. Quickly he acquires a horrid efficiency at rejecting men on the basis of a two-inch photo or two-line bio&amp;mdash;for having close-set eyes, or long gums, or because they kayak, believe in astrology, say they have &amp;ldquo;man fur.&amp;rdquo; Even as he is vexed to discover his unjustified pickiness, what really inhibits him is imagining the men on the other end looking at his own unsmiling, gormless photo and laughing at it.&lt;/li&gt;
-&lt;li&gt;p108 - So all of this caretaking is just pointless sublimation, Kant knows, he really is a genius at channeling his bullshit into laudable endeavors, and it only deepens his conviction that he&amp;rsquo;ll never be able to give Julian the easy loving he deserves, so maybe he should end things before they get any more entangled, so that it won&amp;rsquo;t hurt as much to leave him.&lt;/li&gt;
-&lt;li&gt;p111 - Kant realizes it sounds like he&amp;rsquo;s fishing for compliments, and that in doing so he might find the lake empty. He apologizes and stares at his stupid face in the sideview mirror, getting sucked into an emotional gravity well where he pities Julian for dating such a loser, and resents Julian for pitying him, and pities himself for being pitied, all of which cancel out into silence.&lt;/li&gt;
-&lt;li&gt;Just a ton of notes between 108-120.&lt;/li&gt;
-&lt;li&gt;p125 - my note, not from book: This book having the strange effect of me seeing my anxities in others &amp;amp; the stuff like this and making me feel pleasantly normal by comparison.&lt;/li&gt;
-&lt;li&gt;Hex code for perfect homemade simulacum - (#)F6F3E9. No comment.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Our Dope Feature (p143)
-&lt;ul&gt;
-&lt;li&gt;No specific notes on this one, just an overriding sense of what an asshole the narrator is, and how horrible. So little insight and of course that is the point.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Main Character (p170)
-&lt;ul&gt;
-&lt;li&gt;p200 - my note: Realizing this book is taking every thought and emotion that rejection unsettles and stretches them out far, far, into their maximum. Sometimes even past satire and into total absurdity.&lt;/li&gt;
-&lt;li&gt;p201  - &amp;hellip;the years I&amp;rsquo;d wasted in self-recrimination for betraying myself when there was no self to betray.&lt;/li&gt;
-&lt;li&gt;p231 - I guess we feel responsible to the image of ourselves we&amp;rsquo;ve installed in other people&amp;rsquo;s heads.&lt;/li&gt;
-&lt;li&gt;p238 - my note: hilarious introduction of the author into this sort of meta-narrative in a quasi-fourth-wall break. Really enjoyed all this.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Sixteen Metaphors (p244)
-&lt;ul&gt;
-&lt;li&gt;My note: This little collection of metaphors is pretty depressing. So, basically, I like most of them. A lot of them are pretty mean-spirited about the self. Very in line with the rest of the book.&lt;/li&gt;
-&lt;li&gt;p245 - There are plenty of fish in the sea. But you&amp;rsquo;re not a fish, just an ugly idiot trying to catch one.&lt;/li&gt;
-&lt;li&gt;p246 - On a road trip, your friends in the front seats are enjoying their conversation; you can barely catch a single word. When you try to lean forward and contribute, they listen, kbut you can tell they&amp;rsquo;re annoyed by the effort to include you, so you stop trying. By the time you reach your destination, they&amp;rsquo;ve forgotten you&amp;rsquo;re in the car at all, and they drop the car off at the rental place with you still in it. You consider saying something about it, then think better of it, because you don&amp;rsquo;t want them to feel bad.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Re: Rejection (p249)
-&lt;ul&gt;
-&lt;li&gt;Another snicker-inducing meta-narrative. It basically summarizes the short stories and pokes holes in them. Lots of fun.&lt;/li&gt;
-&lt;li&gt;p257 - Perhaps this is why the protagonists of &lt;em&gt;Rejection&lt;/em&gt; each at some point, after restlessly shuttling between concealing and revealing, eventually retreat to isolation, their only sure defense.&lt;/li&gt;
-&lt;li&gt;p258 - &amp;hellip;the final irony, one that at least your writing seems to grasp, is that rejection is not one-way, and always comes paired with its opposite. For a rejection to be settled, first you&amp;ndash;the reject&amp;ndash;must hear, and comprehend, and accept.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h1 id=&#34;review-1&#34;&gt;Review&lt;/h1&gt;
-&lt;p&gt;I have been habitually in the book store on Saturdays around 10 or 11am for no good reason since getting back into town. I have a 4x4 IKEA KALLAX shelf at home stuffed with unread books and a pile of books on my coffee table and on my record player just staring at me. Yet, I keep going to the store. Anyway, I saw this sitting on the new arrivals table and had a skim of the inner jacket and a random page and thought, well, fuck it. Why not.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>The Old Man &amp; The Sea</title>
       <link>https://tblibrary.com/books/the-old-man--the-sea/</link>
       <pubDate>Thu, 09 Jan 2025 00:00:00 +0000</pubDate>
@@ -38968,7 +38936,7 @@ Y.C.: Almost never. I start to make it up and have happen what would happen as i
       <guid>https://tblibrary.com/2025/</guid>
       <description>&lt;center&gt;
 &lt;div class=&#34;giant-text&#34;&gt;
-  93
+  92
 Books	in 2025
 &lt;/div&gt;
 &lt;/center&gt;
@@ -38985,7 +38953,7 @@ I&#39;d hoped that 2025 would be the year I broke 100, but it was not to be. Tha
       <guid>https://tblibrary.com/2026/</guid>
       <description>&lt;center&gt;
 &lt;div class=&#34;giant-text&#34;&gt;
-  48
+  50
 Books	in 2026
 &lt;/div&gt;
 &lt;/center&gt;
@@ -39257,6 +39225,26 @@ Books	in 2026
   
 
   
+
+  
+  
+
+  
+    
+    
+  
+
+  
+
+  
+  
+
+  
+    
+    
+  
+
+  
     
     
   
@@ -39630,9 +39618,13 @@ Books	in 2026
   
 
   
+
 
 
 
+  
+
+  
 
   
 
@@ -39775,6 +39767,34 @@ Books	in 2026
   
 
 
+
+  
+  
+
+  
+    
+    
+
+    
+    
+  
+
+  
+  
+
+  
+  
+
+  
+    
+    
+
+    
+    
+  
+
+  
+  
 
   
   
@@ -40534,7 +40554,7 @@ Books	in 2026
       }
 
       const rawLabels = &#34;[\&#34;0.0\&#34;,\&#34;2.0\&#34;,\&#34;2.5\&#34;,\&#34;3.0\&#34;,\&#34;3.5\&#34;,\&#34;4.0\&#34;,\&#34;4.5\&#34;,\&#34;5.0\&#34;]&#34;;
-      const rawData   = &#34;[4,4,2,6,4,14,3,11]&#34;;
+      const rawData   = &#34;[4,4,2,7,4,14,4,11]&#34;;
 
       const labels = normalizeToArray(rawLabels).map(v =&gt; String(v));
       const data   = normalizeToArray(rawData).map(v =&gt; Number(v));
@@ -40598,6 +40618,20 @@ Books	in 2026
 
 
 
+
+  
+  
+    
+    
+      
+    
+  
+
+  
+  
+    
+    
+  
 
   
   
