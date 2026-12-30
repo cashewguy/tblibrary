@@ -6,8 +6,17 @@
     <description>Recent content in Now on TB Library</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tblibrary.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Terrace Story</title>
+      <link>https://tblibrary.com/books/terrace-story---hilary-leichter/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tblibrary.com/books/terrace-story---hilary-leichter/</guid>
+      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
+&lt;p&gt;Hillary Leichter’s second novel. I purchased this used copy right after my book club read &lt;em&gt;&lt;a href=&#34;https://tblibrary.com/books/temporary---hilary-leichter/&#34;&gt;Temporary&lt;/a&gt;&lt;/em&gt;, back in 2025, and it has sat on my bookshelf since. Like &lt;em&gt;Temporary&lt;/em&gt;, it is a short little thing. Several stories interweave, dealing with time, grief, family, and (for lack of a better word) internalization.&lt;/p&gt;
+&lt;p&gt;Internalization, meaning, what is happening on the inside. Taking exterior events or feedback and ruminating. The book isn’t ruminous, but in a particular section our main character is super inwardly focused and at times it feels hazy. I’m not sure how to characterize the story. Goodreads has it labeled as “magical realism” though that isn’t quite right. There are no wands or spells. There’d definitely be an X-File on what’s happening though. An unexplained phenomenon.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Northranger</title>
       <link>https://tblibrary.com/books/northranger---rey-terciero/</link>
@@ -44,6 +53,11 @@
 &lt;br /&gt;
 &lt;script&gt;
 const funrev_points = [
+    {
+      title: &#34;\&#34;Terrace Story\&#34;&#34;,
+      rating:  3 ,
+      fun:  3.5 ,
+    },
     {
       title: &#34;\&#34;Northranger\&#34;&#34;,
       rating:  4.5 ,
@@ -2247,7 +2261,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Fiction&#34;,&#34;Nonfiction&#34;,&#34;Memoir&#34;,&#34;Theory&#34;,&#34;Reference&#34;,&#34;Poetry&#34;,&#34;Drama&#34;,&#34;Essays&#34;,&#34;Audiobook&#34;,];
 
-  const dataValues = [ 175 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
+  const dataValues = [ 176 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
 
   new Chart(ctx, {
     type: &#39;pie&#39;,
@@ -2279,7 +2293,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Literary Fiction&#34;,&#34;Science Fiction&#34;,&#34;Other&#34;,&#34;Memoir&#34;,&#34;Fantasy&#34;,&#34;Social Science \/ Policy&#34;,&#34;History&#34;,&#34;Horror&#34;,&#34;Science&#34;,&#34;Suspense \/ Thriller \/ Mystery&#34;,&#34;Comic Book&#34;,&#34;Essay \/ Criticism&#34;,&#34;Arts \/ Photography&#34;,&#34;History \/ Biography&#34;,&#34;Short Stories&#34;,&#34;Poetry&#34;,&#34;Pop Self-Help&#34;,&#34;Satire&#34;,&#34;Screenplay&#34;,&#34;TV \u0026 Film&#34;,&#34;Technology&#34;,];
 
-  const dataValues = [ 82 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 8 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
+  const dataValues = [ 83 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 8 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
 
   const backgroundColors = labels.map(() =&gt;
     `hsla(${Math.floor(Math.random()*360)}, 65%, 60%, 0.65)`
@@ -3927,6 +3941,18 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
         &lt;td&gt;2025-04-03&lt;/td&gt;
         &lt;td&gt;3&lt;/td&gt;
         &lt;td&gt;0.33&lt;/td&gt;
+      &lt;/tr&gt;&lt;tr
+        data-owned=&#34;true&#34;
+        data-read=&#34;true&#34;
+        data-tags=&#34;bookreview,queer-ish&#34;
+      &gt;
+        &lt;td&gt;Hilary Leichter&lt;/td&gt;
+        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/terrace-story---hilary-leichter/&#34;&gt;Terrace Story&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Fiction&lt;/td&gt;
+        &lt;td&gt;Literary Fiction&lt;/td&gt;
+        &lt;td&gt;2026-12-29&lt;/td&gt;
+        &lt;td&gt;3&lt;/td&gt;
+        &lt;td&gt;3.5&lt;/td&gt;
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
@@ -38953,7 +38979,7 @@ I&#39;d hoped that 2025 would be the year I broke 100, but it was not to be. Tha
       <guid>https://tblibrary.com/2026/</guid>
       <description>&lt;center&gt;
 &lt;div class=&#34;giant-text&#34;&gt;
-  50
+  51
 Books	in 2026
 &lt;/div&gt;
 &lt;/center&gt;
@@ -39245,8 +39271,18 @@ Books	in 2026
   
 
   
+
+  
+  
+
+  
+    
     
+  
+
+  
     
+    
   
 
   
@@ -39621,6 +39657,8 @@ Books	in 2026
 
 
 
+
+  
 
   
 
@@ -39767,6 +39805,20 @@ Books	in 2026
   
 
 
+
+  
+  
+
+  
+    
+    
+
+    
+    
+  
+
+  
+  
 
   
   
@@ -40554,7 +40606,7 @@ Books	in 2026
       }
 
       const rawLabels = &#34;[\&#34;0.0\&#34;,\&#34;2.0\&#34;,\&#34;2.5\&#34;,\&#34;3.0\&#34;,\&#34;3.5\&#34;,\&#34;4.0\&#34;,\&#34;4.5\&#34;,\&#34;5.0\&#34;]&#34;;
-      const rawData   = &#34;[4,4,2,7,4,14,4,11]&#34;;
+      const rawData   = &#34;[4,4,2,8,4,14,4,11]&#34;;
 
       const labels = normalizeToArray(rawLabels).map(v =&gt; String(v));
       const data   = normalizeToArray(rawData).map(v =&gt; Number(v));
@@ -40618,6 +40670,14 @@ Books	in 2026
 
 
 
+
+  
+  
+    
+    
+      
+    
+  
 
   
   
