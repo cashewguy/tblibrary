@@ -10,8 +10,8 @@
 <meta name="description" content="Search - TB Library">
 <meta name="author" content="">
 <link rel="canonical" href="https://tblibrary.com/search/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.779799d49da1c3d099787912f21929c11d1f374deab0d4e88393359d20853035.css" integrity="sha256-d5eZ1J2hw9CZeHkS8hkpwR0fN03qsNTog5M1nSCFMDU=" rel="preload stylesheet" as="style"><link crossorigin="anonymous" rel="preload" as="fetch" href="../index.json">
-<script defer crossorigin="anonymous" src="/assets/js/search.0bef5410abc316d44ecf1be831635d1ff37c16a98644c336a9acfc7ad3a34fbb.js" integrity="sha256-C&#43;9UEKvDFtROzxvoMWNdH/N8FqmGRMM2qaz8etOjT7s="></script>
+<link crossorigin="anonymous" href="/assets/css/stylesheet.6ee442b36a226811651cd6559a6ccda46d5a472465817c4766b0eb90c6ef749f.css" integrity="sha256-buRCs2oiaBFlHNZVmmzNpG1aRyRlgXxHZrDrkMbvdJ8=" rel="preload stylesheet" as="style"><link crossorigin="anonymous" rel="preload" as="fetch" href="../index.json">
+<script defer crossorigin="anonymous" src="/assets/js/search.ac7fa942baa79bfdb6c6703233f70f7fb1aad5a0c62a8e5d3b9d45596a8f671c.js" integrity="sha256-rH&#43;pQrqnm/22xnAyM/cPf7Gq1aDGKo5dO51FWWqPZxw="></script>
 <link rel="icon" href="https://tblibrary.com/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://tblibrary.com/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tblibrary.com/favicon-32x32.png">
@@ -68,7 +68,7 @@
     }
 
 </script>
-<link rel="stylesheet" href="https://tblibrary.com/css/default.min.94b44dbb5a79d667e744362180dcd30ca3a2ff243537b500f8cd6d4b506473d2.css">
+<link rel="stylesheet" href="https://tblibrary.com/css/default.min.5d4a8118b58bce320bb54970759e212d01dc7b4a935d0e92bb8e13fe0926188f.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script>
@@ -181,7 +181,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-KH72J4SGJ8"></script>
       <script>
         var doNotTrack = false;
-        if ( true ) {
+        if ( false ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -211,7 +211,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <meta property="og:description"
       content="My book library">
-  <meta property="og:locale" content="en-us">
+  <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
 
   <meta name="twitter:card" content="summary">
@@ -324,19 +324,15 @@ document.addEventListener('DOMContentLoaded', function () {
         </ul>
     </nav>
 </header><main class="main">
-
 <h1>Search</h1>
 
+<div id="search"></div>
 
-<div id="search" class="pagefind-ui"></div>
-
+<script src="/pagefind/pagefind.js"></script>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
-  window.addEventListener("DOMContentLoaded", function () {
-    new PagefindUI({
-      element: "#search",
-      basePath: "/pagefind/"
-    });
+  new PagefindUI({
+    element: "#search"
   });
 </script>
 
@@ -344,7 +340,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://tblibrary.com/">TB Library</a></span> · 
+        <span>&copy; 2027 <a href="https://tblibrary.com/">TB Library</a></span> · 
 
     
     
