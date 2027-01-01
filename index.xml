@@ -6,8 +6,16 @@
     <description>Recent content in Now on TB Library</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tblibrary.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grief</title>
+      <link>https://tblibrary.com/books/grief---andrew-holleran/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tblibrary.com/books/grief---andrew-holleran/</guid>
+      <description>&lt;h2 id=&#34;review&#34;&gt;Review&lt;/h2&gt;
+&lt;p&gt;I made an impulse purchase a week ago as I read &lt;em&gt;&lt;a href=&#34;https://tblibrary.com/books/the-beauty-of-men---andrew-holleran/&#34;&gt;The Beauty of Men&lt;/a&gt;.&lt;/em&gt; At the time, I wasn’t sure how I felt about Holleran’s writing, and I leaned pretty negative. That rebounded just a bit by the end of the book, but I still wanted something different to evaluate. &lt;em&gt;Grief&lt;/em&gt; is Holleran’s short novel published in 2006. After his mother’s death following a long illness, our protagonist comes to Washington, D.C., to teach class at a college. There, he rents a room in a townhouse near Dupont Circle and begins reading letters written by Mary Todd Lincoln.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Terrace Story</title>
       <link>https://tblibrary.com/books/terrace-story---hilary-leichter/</link>
@@ -53,6 +61,11 @@
 &lt;br /&gt;
 &lt;script&gt;
 const funrev_points = [
+    {
+      title: &#34;\&#34;Grief\&#34;&#34;,
+      rating:  4.5 ,
+      fun:  2.33 ,
+    },
     {
       title: &#34;\&#34;Terrace Story\&#34;&#34;,
       rating:  3 ,
@@ -2261,7 +2274,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Fiction&#34;,&#34;Nonfiction&#34;,&#34;Memoir&#34;,&#34;Theory&#34;,&#34;Reference&#34;,&#34;Poetry&#34;,&#34;Drama&#34;,&#34;Essays&#34;,&#34;Audiobook&#34;,];
 
-  const dataValues = [ 176 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
+  const dataValues = [ 177 , 55 , 28 , 11 , 8 , 7 , 5 , 4 , 1 ,];
 
   new Chart(ctx, {
     type: &#39;pie&#39;,
@@ -2293,7 +2306,7 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
 
   const labels = [&#34;Literary Fiction&#34;,&#34;Science Fiction&#34;,&#34;Other&#34;,&#34;Memoir&#34;,&#34;Fantasy&#34;,&#34;Social Science \/ Policy&#34;,&#34;History&#34;,&#34;Horror&#34;,&#34;Science&#34;,&#34;Suspense \/ Thriller \/ Mystery&#34;,&#34;Comic Book&#34;,&#34;Essay \/ Criticism&#34;,&#34;Arts \/ Photography&#34;,&#34;History \/ Biography&#34;,&#34;Short Stories&#34;,&#34;Poetry&#34;,&#34;Pop Self-Help&#34;,&#34;Satire&#34;,&#34;Screenplay&#34;,&#34;TV \u0026 Film&#34;,&#34;Technology&#34;,];
 
-  const dataValues = [ 83 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 8 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
+  const dataValues = [ 84 , 38 , 23 , 22 , 17 , 17 , 11 , 11 , 9 , 9 , 8 , 8 , 5 , 5 , 5 , 4 , 4 , 4 , 4 , 4 , 4 ,];
 
   const backgroundColors = labels.map(() =&gt;
     `hsla(${Math.floor(Math.random()*360)}, 65%, 60%, 0.65)`
@@ -2477,6 +2490,18 @@ document.addEventListener(&#34;DOMContentLoaded&#34;, function () {
         &lt;td&gt;2025-06-09&lt;/td&gt;
         &lt;td&gt;4.5&lt;/td&gt;
         &lt;td&gt;3.67&lt;/td&gt;
+      &lt;/tr&gt;&lt;tr
+        data-owned=&#34;true&#34;
+        data-read=&#34;true&#34;
+        data-tags=&#34;bookreview,queer&#34;
+      &gt;
+        &lt;td&gt;Andrew Holleran&lt;/td&gt;
+        &lt;td&gt;&lt;a href=&#34;https://tblibrary.com/books/grief---andrew-holleran/&#34;&gt;Grief&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Fiction&lt;/td&gt;
+        &lt;td&gt;Literary Fiction&lt;/td&gt;
+        &lt;td&gt;2026-12-31&lt;/td&gt;
+        &lt;td&gt;4.5&lt;/td&gt;
+        &lt;td&gt;2.33&lt;/td&gt;
       &lt;/tr&gt;&lt;tr
         data-owned=&#34;true&#34;
         data-read=&#34;true&#34;
@@ -38979,7 +39004,7 @@ I&#39;d hoped that 2025 would be the year I broke 100, but it was not to be. Tha
       <guid>https://tblibrary.com/2026/</guid>
       <description>&lt;center&gt;
 &lt;div class=&#34;giant-text&#34;&gt;
-  51
+  52
 Books	in 2026
 &lt;/div&gt;
 &lt;/center&gt;
@@ -39014,6 +39039,69 @@ Books	in 2026
       
         &lt;a
           class=&#34;cover-tile is-featured&#34;
+          href=&#34;https://tblibrary.com/books/northranger---rey-terciero/&#34;
+          title=&#34;Northranger&#34;
+          aria-label=&#34;Open review: Northranger&#34;
+        &gt;
+          &lt;img
+            src=&#34;https://tblibrary.com/covers/northranger.jpg&#34;
+            alt=&#34;Cover of Northranger&#34;
+            loading=&#34;lazy&#34;
+            decoding=&#34;async&#34;
+          &gt;
+
+          &lt;div class=&#34;cover-overlay&#34;&gt;
+            &lt;div class=&#34;cover-title&#34;&gt;Northranger&lt;/div&gt;
+            &lt;div class=&#34;cover-stars&#34;&gt;
+              &lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star-half-stroke tb-star&#34;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/a&gt;
+      
+        &lt;a
+          class=&#34;cover-tile is-featured&#34;
+          href=&#34;https://tblibrary.com/books/cathedrals---claudia-pi%C3%B1eiro/&#34;
+          title=&#34;Cathedrals&#34;
+          aria-label=&#34;Open review: Cathedrals&#34;
+        &gt;
+          &lt;img
+            src=&#34;https://tblibrary.com/covers/cathedrals.jpg&#34;
+            alt=&#34;Cover of Cathedrals&#34;
+            loading=&#34;lazy&#34;
+            decoding=&#34;async&#34;
+          &gt;
+
+          &lt;div class=&#34;cover-overlay&#34;&gt;
+            &lt;div class=&#34;cover-title&#34;&gt;Cathedrals&lt;/div&gt;
+            &lt;div class=&#34;cover-stars&#34;&gt;
+              &lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/a&gt;
+      
+        &lt;a
+          class=&#34;cover-tile is-featured&#34;
+          href=&#34;https://tblibrary.com/books/command-and-control---eric-schlosser/&#34;
+          title=&#34;Command and Control&#34;
+          aria-label=&#34;Open review: Command and Control&#34;
+        &gt;
+          &lt;img
+            src=&#34;https://tblibrary.com/covers/command-and-control.jpg&#34;
+            alt=&#34;Cover of Command and Control&#34;
+            loading=&#34;lazy&#34;
+            decoding=&#34;async&#34;
+          &gt;
+
+          &lt;div class=&#34;cover-overlay&#34;&gt;
+            &lt;div class=&#34;cover-title&#34;&gt;Command and Control&lt;/div&gt;
+            &lt;div class=&#34;cover-stars&#34;&gt;
+              &lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-regular fa-star tb-star tb-star-empty&#34;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/a&gt;
+      
+        &lt;a
+          class=&#34;cover-tile is-featured&#34;
           href=&#34;https://tblibrary.com/books/american-tabloid---james-ellroy/&#34;
           title=&#34;American Tabloid&#34;
           aria-label=&#34;Open review: American Tabloid&#34;
@@ -39027,6 +39115,27 @@ Books	in 2026
 
           &lt;div class=&#34;cover-overlay&#34;&gt;
             &lt;div class=&#34;cover-title&#34;&gt;American Tabloid&lt;/div&gt;
+            &lt;div class=&#34;cover-stars&#34;&gt;
+              &lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star-half-stroke tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-cat tb-flag-icon&#34; title=&#34;Ripley&#34;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/a&gt;
+      
+        &lt;a
+          class=&#34;cover-tile is-featured&#34;
+          href=&#34;https://tblibrary.com/books/moby-dick---herman-melville/&#34;
+          title=&#34;Moby-Dick&#34;
+          aria-label=&#34;Open review: Moby-Dick&#34;
+        &gt;
+          &lt;img
+            src=&#34;https://tblibrary.com/covers/moby-dick.jpg&#34;
+            alt=&#34;Cover of Moby-Dick&#34;
+            loading=&#34;lazy&#34;
+            decoding=&#34;async&#34;
+          &gt;
+
+          &lt;div class=&#34;cover-overlay&#34;&gt;
+            &lt;div class=&#34;cover-title&#34;&gt;Moby-Dick&lt;/div&gt;
             &lt;div class=&#34;cover-stars&#34;&gt;
               &lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-star-half-stroke tb-star&#34;&gt;&lt;/i&gt;&lt;i class=&#34;fa-solid fa-cat tb-flag-icon&#34; title=&#34;Ripley&#34;&gt;&lt;/i&gt;
             &lt;/div&gt;
@@ -39141,6 +39250,16 @@ Books	in 2026
 
 
 
+
+  
+  
+
+  
+    
+    
+  
+
+  
 
   
   
@@ -40132,6 +40251,20 @@ Books	in 2026
   
 
   
+    
+    
+
+    
+    
+  
+
+  
+  
+
+  
+  
+
+  
 
   
   
@@ -40606,7 +40739,7 @@ Books	in 2026
       }
 
       const rawLabels = &#34;[\&#34;0.0\&#34;,\&#34;2.0\&#34;,\&#34;2.5\&#34;,\&#34;3.0\&#34;,\&#34;3.5\&#34;,\&#34;4.0\&#34;,\&#34;4.5\&#34;,\&#34;5.0\&#34;]&#34;;
-      const rawData   = &#34;[4,4,2,8,4,14,4,11]&#34;;
+      const rawData   = &#34;[4,4,2,8,4,14,5,11]&#34;;
 
       const labels = normalizeToArray(rawLabels).map(v =&gt; String(v));
       const data   = normalizeToArray(rawData).map(v =&gt; Number(v));
@@ -40670,6 +40803,12 @@ Books	in 2026
 
 
 
+
+  
+  
+    
+    
+  
 
   
   
